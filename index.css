@@ -1,0 +1,38 @@
+html * {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  font-size: 40px;
+  padding: 30px 30px;
+
+  span {
+    flex: 1;
+    /* margin-right: 100px; */
+  }
+
+  .rightSide {
+    display: flex;
+    justify-content: center;
+      width: 100%;
+
+    ul {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 20px;
+
+      li {
+        list-style: none;
+
+        a {
+          text-decoration: none;
+          color: black;
+        }
+      }
+    }
+  }
+}
